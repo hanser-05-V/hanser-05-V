@@ -10,7 +10,7 @@
 
 <p align="center">
   <samp>
-    Hi there! I'm <b>Dino</b> (李帅), a Digital Media Technology student at <b>Chengdu University</b> — 
+    Hi there! I'm <b>Dino</b> (suisui), a Digital Media Technology student at <b>Chengdu University</b> — 
     passionate about the intersection of <b>game development</b> and <b>artificial intelligence</b>.<br>
     I build games with Unity & C#, craft AI agent systems like the <b>LS Claude Agent Department</b>, 
     and explore how machines can augment the creative process.<br>
